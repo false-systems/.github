@@ -91,7 +91,6 @@ one change, through all four tools.
 Not everything here is part of a product. Some of it solves a problem cleanly
 enough to stand alone, and is published for that reason.
 
-- [jälki](https://github.com/false-systems/jalki): ask the Linux kernel what went wrong, with eBPF probes.
 - [syvä](https://github.com/false-systems/syva): node-local eBPF enforcement that isolates workload zones. Experimental.
 - [rauta](https://github.com/false-systems/rauta): a Kubernetes API gateway in Rust.
 - [false-agent-protocol](https://github.com/false-systems/false-agent-protocol): versioned contracts between the tools.
