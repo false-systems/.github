@@ -1,26 +1,56 @@
 <img src="false-systems.svg" alt="False Systems: computing as craft." width="100%">
 
-**Delegate more. Move faster. Keep control.**
+**Agent work that lasts, aligns and answers for itself.**
 
-People and AI agents now work on the same tasks. The work crosses tools:
-a request becomes an agent session, a commit, a test run, a credential, a
-deployment. Each tool sees its own part, and the thread between the request,
-the permission to act and the result gets lost. False Systems builds the
-infrastructure that keeps that thread: one control plane for humans, AI agents
-and infrastructure.
+Agent work today lives in a terminal on someone's laptop. Close the lid and it
+stops; ask what happened and you get the agent's own account. False Systems
+builds the place where that work runs instead: on machines you manage, under
+its own identity, with a record of what actually happened.
 
 [false-systems.com](https://false-systems.com) ·
+[Habitat](https://false-systems.com/habitat.html) ·
+[Journal](https://false-systems.com/blog.html) ·
 [Manifesto](https://false-systems.com/manifesto.html) ·
-[Talk with us](https://false-systems.com/about.html)
+[LinkedIn](https://www.linkedin.com/company/false-systems/) ·
+[Request access](mailto:yair@false-systems.com?subject=Habitat%20access)
 
-## What we build
+## Habitat
+
+**Run there. Work here. Keep the record.**
+
+Habitat is where agent work runs. Agents, builds and shells run on machines
+your team manages, while your editor and terminal stay on your laptop.
+
+- **It lasts.** The work keeps going when the laptop closes, and you can pick
+  it up from another device.
+- **It aligns.** Each piece of work has one identity and one writer at a time.
+  Agents working toward the same goal are told about each other.
+- **It answers for itself.** Habitat records how each command actually ended.
+  When it cannot know, it writes "unknown" rather than guess.
+
+It runs on Linux or Kubernetes, and works with Claude Code, Codex or your own
+agents.
+
+```sh
+habitat up
+habitat run -- cargo test
+habitat shell
+```
+
+Read [Habitat: Where Work Lives](https://false-systems.com/habitat-where-work-lives.html),
+or [request access](mailto:yair@false-systems.com?subject=Habitat%20access).
+
+## The platform
 
 <img src="platform.svg" alt="People and agents start a piece of work. Control Plane coordinates who may do what, Habitat runs it on replaceable workers, and Evidence records what happened." width="100%">
 
+Habitat keeps the work, Control Plane sets the rules, and the record keeps each
+fact's source.
+
 | | |
 |---|---|
-| [**Control Plane**](https://false-systems.com/control-plane.html) | Coordinates. Defines how work happens in your organisation: who takes part, who may decide, and what done means, for people and agents alike. |
-| [**Habitat**](https://false-systems.com/habitat.html) | Executes. Runs the work locally, remotely or inside your infrastructure. The work keeps its permissions, history and results when a worker stops or is replaced. |
+| [**Habitat**](https://false-systems.com/habitat.html) | Executes. Every piece of agent work gets a place to run, an identity that outlives the laptop, and a record of what actually happened. |
+| [**Control Plane**](https://false-systems.com/control-plane.html) | Coordinates. Knows people, agents and their work, and decides who may change what. Agents act under their own name, with rights narrower than their person's. |
 | [**Evidence**](https://false-systems.com/evidence.html) | Establishes. A checkable account of what happened, separate from the agent's own story, that keeps what was observed apart from what was inferred. |
 
 ## Open tools for working with coding agents
@@ -53,6 +83,8 @@ one change, through all four tools.
   never zero.
 - **Portable.** Your work, rules and records belong to you, not to an agent
   vendor or to us.
+- **Durable.** The machine was never the work. The work outlives the laptop,
+  the worker and the session that started it.
 
 ## Also open
 
@@ -66,7 +98,8 @@ enough to stand alone, and is published for that reason.
 
 ## Status
 
-Early. Interfaces change. Ask before you build on anything here; the four
+Early. Habitat is in early access: [request access](mailto:yair@false-systems.com?subject=Habitat%20access).
+Interfaces change. Ask before you build on anything here; the four
 tools for coding agents are the most settled.
 
-<sub>False Systems · Berlin — Helsinki · computing as craft</sub>
+<sub>False Systems · three founders in Berlin and Helsinki · computing as craft</sub>
