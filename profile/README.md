@@ -97,7 +97,6 @@ enough to stand alone, and is published for that reason.
 
 ## Status
 
-Early. Habitat is in early access: [request access](mailto:yair@false-systems.com?subject=Habitat%20access).
 Interfaces change. Ask before you build on anything here; the four
 tools for coding agents are the most settled.
 
