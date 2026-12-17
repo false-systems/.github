@@ -1,6 +1,6 @@
 <img src="false-systems.svg" alt="False Systems: computing as craft." width="100%">
 
-**Agent work that lasts, aligns and answers for itself.**
+**Agent work that lasts, aligns and answers for itself. Habitat keeps it portable, simple and accountable.**
 
 Agent work today lives in a terminal on someone's laptop. Close the lid and it
 stops; ask what happened and you get the agent's own account. False Systems
@@ -16,17 +16,18 @@ its own identity, with a record of what actually happened.
 
 ## Habitat
 
-**Run there. Work here. Keep the record.**
+**Portable. Simple. Accountable.**
 
 Habitat is where agent work runs. Agents, builds and shells run on machines
 your team manages, while your editor and terminal stay on your laptop.
 
-- **It lasts.** The work keeps going when the laptop closes, and you can pick
-  it up from another device.
-- **It aligns.** Each piece of work has one identity and one writer at a time.
-  Agents working toward the same goal are told about each other.
-- **It answers for itself.** Habitat records how each command actually ended.
-  When it cannot know, it writes "unknown" rather than guess.
+- **Portable.** The work keeps going when the laptop closes. Pick it up from
+  another device, or hand it to a colleague; it keeps one identity and one
+  writer at a time.
+- **Simple.** Three commands, with the agent, editor and terminal you already
+  use.
+- **Accountable.** Habitat records how each command actually ended. When it
+  cannot know, it writes "unknown" rather than guess.
 
 It runs on Linux or Kubernetes, and works with Claude Code, Codex or your own
 agents.
@@ -42,7 +43,7 @@ or [request access](mailto:yair@false-systems.com?subject=Habitat%20access).
 
 ## The platform
 
-<img src="platform.svg" alt="People and agents start a piece of work. Control Plane coordinates who may do what, Habitat runs it on replaceable workers, and Evidence records what happened." width="100%">
+<img src="platform.svg" alt="People and agents start a piece of work. Control Plane coordinates who may do what, Habitat runs it on replaceable workers, and the record keeps what happened." width="100%">
 
 Habitat keeps the work, Control Plane sets the rules, and the record keeps each
 fact's source.
@@ -51,7 +52,6 @@ fact's source.
 |---|---|
 | [**Habitat**](https://false-systems.com/habitat.html) | Executes. Every piece of agent work gets a place to run, an identity that outlives the laptop, and a record of what actually happened. |
 | [**Control Plane**](https://false-systems.com/control-plane.html) | Coordinates. Knows people, agents and their work, and decides who may change what. Agents act under their own name, with rights narrower than their person's. |
-| [**Evidence**](https://false-systems.com/evidence.html) | Establishes. A checkable account of what happened, separate from the agent's own story, that keeps what was observed apart from what was inferred. |
 
 ## Open tools for working with coding agents
 
